@@ -4,11 +4,12 @@ import { v4 as uuid } from "uuid"
 import { categories } from "../data/categories"
 import type { Activity } from "../types"
 import type { ActivityActions, ActivityState } from "../reducers/activity-reducer"
+import useActivity from "../hook/useActivity"
 
-type FormProps = {
-    state: ActivityState
-    dispatch: Dispatch<ActivityActions>
-}
+// type FormProps = {
+//     state: ActivityState
+//     dispatch: Dispatch<ActivityActions>
+// }
 
 const initialState: Activity = {
     id: uuid(),
@@ -17,7 +18,9 @@ const initialState: Activity = {
     calories: 0
 }
 
-export default function Form({ dispatch, state }: FormProps) {
+export default function Form() {
+
+    const {state, dispatch} = useActivity();
 
     const [activity, setActivity] = useState<Activity>(initialState)
 
