@@ -2,8 +2,6 @@ import type { Activity } from "../types"
 import { PencilSquareIcon, XCircleIcon } from "@heroicons/react/24/outline"
 import { categories } from "../data/categories"
 import { useMemo } from "react"
-import type { Dispatch } from 'react'
-import type { ActivityActions } from "../reducers/activity-reducer"
 import useActivity from "../hook/useActivity"
 
 // type ActivityListProps = {

@@ -1,9 +1,8 @@
 import { useEffect, useState } from "react"
-import type { ChangeEvent, Dispatch, FormEvent } from "react"
+import type { ChangeEvent, FormEvent } from "react"
 import { v4 as uuid } from "uuid"
 import { categories } from "../data/categories"
 import type { Activity } from "../types"
-import type { ActivityActions, ActivityState } from "../reducers/activity-reducer"
 import useActivity from "../hook/useActivity"
 
 // type FormProps = {

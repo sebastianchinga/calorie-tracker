@@ -1,6 +1,5 @@
 import Form from "./components/Form"
-import { useEffect, useMemo, useReducer } from "react"
-import { activityReducer, initialState } from "./reducers/activity-reducer"
+import { useEffect, useMemo } from "react"
 import ActivityList from "./components/ActivityList"
 import CalorieTracker from "./components/CalorieTracker"
 import useActivity from "./hook/useActivity"
